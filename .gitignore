@@ -1,0 +1,10 @@
+# Nix-Build-Links
+result
+result-*
+
+# Lokale, grosse ISO-Abbilder nicht ins Git-Repository legen
+*.iso
+
+# Lokale Editor-/Direnv-Dateien
+.direnv/
+.envrc
